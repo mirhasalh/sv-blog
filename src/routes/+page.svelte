@@ -116,8 +116,8 @@
     <PixelCanvas />
     <div class="curtain-left bg-base-200"></div>
     <div class="curtain-right bg-base-200"></div>
-    <div class="relative hero-content z-10 w-full max-w-5xl flex-col justify-between lg:flex-row">
-      <div class="pt-6 text-center lg:text-start">
+    <div class="relative hero-content z-10 w-full max-w-5xl flex-col justify-between md:flex-row">
+      <div class="pt-6 text-center md:text-start">
         <h1 id="greeting" class="merriweather reveal-fade-fly-blur text-3xl font-bold md:text-5xl xl:text-7xl">
           <img class="animate-wave inline-block w-10 pb-2 md:w-16 md:pb-4 xl:w-22" src="./waving-hand.svg" alt="Waving hand" width="100" />
           {l10n('greetings.hello')}
@@ -128,7 +128,7 @@
           {l10n('greetings.message')}
         </p>
       </div>
-      <img class="reveal-fade-fly-blur animation-delay-300 w-full max-w-sm rounded-2xl border-1 border-primary/60" src="https://irhas.site/IMG_20250501-170202.webp" width="1080" height="800" alt="Irhas" />
+      <img class="reveal-fade-fly-blur animation-delay-300 w-full max-w-sm rounded-xl" src="https://irhas.site/IMG_20250501-170202.webp" width="1080" height="800" alt="Irhas" />
     </div>
   </section>
   <section class="reveal-fade-fly-blur animation-delay-700 relative" aria-labelledby="technology-stack">
@@ -165,7 +165,7 @@
       </div>
     </Marquee>
   </section>
-  <section class="hero" aria-labelledby="latest-posts">
+  <section class="reveal-fade-fly-blur animation-delay-700 hero" aria-labelledby="latest-posts">
     <div class="hero-content w-full flex-col">
       <header class="navbar border-b-1 border-base-content/5">
         <div class="flex-1">
