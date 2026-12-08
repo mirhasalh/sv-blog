@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@plugin "@tailwindcss/typography";
 @plugin 'daisyui';
 
 @plugin "daisyui/theme" {
@@ -226,17 +227,8 @@ html {
   animation-delay: .5s;
 }
 
-article p:first-of-type::first-letter {
+.article p:first-of-type::first-letter {
   initial-letter: 3;
-}
-
-.article {
-  display: flex;
-  flex-direction: column;
-}
-
-.article>*:not(:last-child) {
-  margin-bottom: 1.25rem;
 }
 
 .article>h1,
@@ -246,8 +238,7 @@ article p:first-of-type::first-letter {
 .article>h5,
 .article>h5,
 .article>h6 {
-  margin-bottom: 1.25rem;
-  margin-top: 2.5rem;
+  font-family: "Merriweather", Georgia, serif;
 }
 
 .article h1 a span::before,
@@ -260,13 +251,10 @@ article p:first-of-type::first-letter {
   content: "#";
   font-family: system-ui;
   margin-right: 0.25rem;
-  opacity: 1;
-  transition: opacity .1s linear;
 }
 
-.blockquote {
-  padding: 1.25em 1em;
-  margin: 1em 0;
+.hljs {
+  background: oklch(13.9% 0.006 354.7) !important;
 }
 
 .btn-suggestion .trailing {

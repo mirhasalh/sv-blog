@@ -1,5 +1,5 @@
 <script lang="ts">
-  import 'highlight.js/styles/atom-one-dark.css'
+  import 'highlight.js/styles/atom-one-dark.min.css'
 
   import Sanitized from '#lib/components/Sanitized.svelte'
   import { domain } from '#lib/config.ts'
@@ -25,18 +25,7 @@
 
   const onElement = () => {
     pageState.highlightElement(parsedEl)
-    pageState.setPreStyle(parsedEl)
-    pageState.setHeadingStyle(parsedEl)
-    pageState.setPStyle(parsedEl)
-    pageState.setCodeBlockStyle(parsedEl)
-    pageState.setInlineCodeStyle(parsedEl)
-    pageState.setLinkStyle(parsedEl)
     pageState.setLinkAttributes(parsedEl)
-    pageState.setBlockquoteStyle(parsedEl)
-    pageState.setTableStyle(parsedEl)
-    pageState.setTableHeaderStyle(parsedEl)
-    pageState.setUnorderedListStyle(parsedEl)
-    pageState.setOrderedListStyle(parsedEl)
     toc = pageState.buildToc(parsedEl)
   }
 
@@ -123,19 +112,21 @@
       </div>
     </div>
   </aside>
-  <main class="min-w-0 lg:flex-1">
-    <article class="article w-full p-4 sm:p-8" bind:this={parsedEl}>
+  <main class="min-w-0 p-4 lg:flex-1">
+    <article class="article roboto-serif mx-auto prose lg:prose-xl" bind:this={parsedEl}>
       <span id="open-in-new-tab" class="sr-only">Opens in a new tab.</span>
       <Sanitized html={data.code} />
     </article>
-    <ul class="flex gap-1 px-4 pb-10 md:px-8">
-      {#each data.post.tags as tag}
-        <li>
-          <a class="roboto-serif btn btn-secondary" href={`/posts/s/?tag=${tag}`}>
-            {tag}
-          </a>
-        </li>
-      {/each}
-    </ul>
+    <div class="mx-auto pt-6 pb-10 sm:max-w-xl xl:max-w-3xl xl:px-5">
+      <ul class="flex flex-wrap gap-1">
+        {#each data.post.tags as tag}
+          <li>
+            <a class="roboto-serif btn btn-secondary" href={`/posts/s/?tag=${tag}`}>
+              {tag}
+            </a>
+          </li>
+        {/each}
+      </ul>
+    </div>
   </main>
 </div>

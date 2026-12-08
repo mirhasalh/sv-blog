@@ -34,103 +34,11 @@ export class PostPageState {
     htmlElement.querySelectorAll('pre code:not(.hljs)').forEach((block) => hljs.highlightElement(block as HTMLElement))
   }
 
-  setPreStyle = (htmlElement: HTMLElement) => {
-    const preStyle = ['jetbrains-mono', 'overflow-x-auto', 'text-sm']
-
-    htmlElement.querySelectorAll('pre').forEach((preEl) => {
-      preEl.classList.add(...preStyle)
-    })
-  }
-
-  setCodeBlockStyle = (htmlElement: HTMLElement) => {
-    const codeBlockStyle = ['jetbrains-mono', 'p-4']
-
-    htmlElement.querySelectorAll('pre > code').forEach((codeEl) => {
-      codeEl.classList.add(...codeBlockStyle)
-    })
-  }
-
-  setInlineCodeStyle = (htmlElement: HTMLElement) => {
-    const codeStyle = ['jetbrains-mono', 'badge', 'badge-soft', 'badge-secondary', 'badge-sm', 'whitespace-nowrap']
-
-    htmlElement.querySelectorAll('p > code').forEach((codeEl) => {
-      codeEl.classList.add(...codeStyle)
-    })
-
-    htmlElement.querySelectorAll('li > code').forEach((codeEl) => {
-      codeEl.classList.add(...codeStyle)
-    })
-  }
-
-  setHeadingStyle = (htmlElement: HTMLElement) => {
-    const headingStyle = ['merriweather', 'text-2xl', 'font-bold']
-
-    htmlElement.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach((headingEl) => {
-      headingEl.classList.add(...headingStyle)
-    })
-  }
-
-  setPStyle = (htmlElement: HTMLElement) => {
-    const pStyle = ['roboto-serif']
-
-    htmlElement.querySelectorAll('p').forEach((pEl) => {
-      pEl.classList.add(...pStyle)
-    })
-  }
-
-  setLinkStyle = (htmlElement: HTMLElement) => {
-    const linkStyle = ['roboto-serif', 'link', 'link-primary', 'link-hover']
-
-    htmlElement.querySelectorAll('p > a').forEach((linkEl) => {
-      linkEl.classList.add(...linkStyle)
-    })
-  }
-
   setLinkAttributes = (htmlElement: HTMLElement) => {
     htmlElement.querySelectorAll('p > a').forEach((linkEl) => {
       linkEl.setAttribute('target', '_blank')
       linkEl.setAttribute('rel', 'noopener noreferrer')
       linkEl.setAttribute('aria-describedby', 'open-in-new-tab')
-    })
-  }
-
-  setBlockquoteStyle = (htmlElement: HTMLElement) => {
-    const linkStyle = ['jetbrains-mono', 'blockquote', 'italic', 'bg-base-300', 'rounded-none', 'border-l-1', 'border-base-content/20']
-
-    htmlElement.querySelectorAll('blockquote').forEach((blockquoteEl) => {
-      blockquoteEl.classList.add(...linkStyle)
-    })
-  }
-
-  setTableStyle = (htmlElement: HTMLElement) => {
-    const tableStyle = ['table', 'table-zebra', 'bg-base-100']
-
-    htmlElement.querySelectorAll('table').forEach((tableEl) => {
-      tableEl.classList.add(...tableStyle)
-    })
-  }
-
-  setTableHeaderStyle = (htmlElement: HTMLElement) => {
-    const tableHeadStyle = ['bg-base-300']
-
-    htmlElement.querySelectorAll('thead').forEach((tableHeadEl) => {
-      tableHeadEl.classList.add(...tableHeadStyle)
-    })
-  }
-
-  setUnorderedListStyle = (htmlElement: HTMLElement) => {
-    const ulStyle = ['roboto-serif', 'list', 'list-disc', 'pl-6', 'space-y-2']
-
-    htmlElement.querySelectorAll('ul').forEach((ulEl) => {
-      ulEl.classList.add(...ulStyle)
-    })
-  }
-
-  setOrderedListStyle = (htmlElement: HTMLElement) => {
-    const olStyle = ['roboto-serif', 'list', 'list-decimal', 'pl-6', 'space-y-2']
-
-    htmlElement.querySelectorAll('ol').forEach((ulEl) => {
-      ulEl.classList.add(...olStyle)
     })
   }
 
